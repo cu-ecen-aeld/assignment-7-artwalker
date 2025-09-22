@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+9068e415a4eda7660196fc75af0aa0e8 /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_hello_Runner.c

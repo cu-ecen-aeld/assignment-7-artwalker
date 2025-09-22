@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/test/assignment1/Test_hello.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_hello.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_hello.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/test/assignment1/Test_hello.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/test/assignment1/Test_assignment_validate.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_assignment_validate.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_assignment_validate.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/test/assignment1/Test_assignment_validate.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/test/assignment1/Test_hello_Runner.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_hello_Runner.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_hello_Runner.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/test/assignment1/Test_hello_Runner.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/test/assignment1/Test_assignment_validate_Runner.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_assignment_validate_Runner.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/assignment1/Test_assignment_validate_Runner.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/test/assignment1/Test_assignment_validate_Runner.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/__/examples/autotest-validate/autotest-validate.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/examples/autotest-validate/autotest-validate.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/examples/autotest-validate/autotest-validate.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/__/examples/autotest-validate/autotest-validate.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/. -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/.. -pthread -Wall -Werror -g -o CMakeFiles/assignment-autotest.dir/test/unity_runner.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/unity_runner.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/test/unity_runner.c",
+  "output": "assignment-autotest/CMakeFiles/assignment-autotest.dir/test/unity_runner.c.o"
+},
+{
+  "directory": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/build/assignment-autotest/Unity/src",
+  "command": "/usr/bin/gcc  -I/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src -pthread -g -o CMakeFiles/unity.dir/unity.c.o -c /home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src/unity.c",
+  "file": "/home/xinxingwang/Projects/Coursera/13_LinuxSystemProgramming/assignment-1-artwalker/assignment-autotest/Unity/src/unity.c",
+  "output": "assignment-autotest/Unity/src/CMakeFiles/unity.dir/unity.c.o"
+}
+]
